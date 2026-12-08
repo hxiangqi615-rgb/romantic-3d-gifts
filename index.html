@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D 浪漫粒子礼物合集</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap');
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 18px;
+      background: radial-gradient(circle at 50% 25%, #240c24 0%, #090510 65%, #030106 100%);
+      color: #fff6fa;
+      font-family: 'Noto Serif SC', 'PingFang SC', 'Microsoft YaHei', serif;
+    }
+    h1 {
+      font-size: clamp(24px, 5vw, 38px);
+      letter-spacing: 0.14em;
+      background: linear-gradient(120deg, #fff 10%, #ff9ec7 50%, #ffd89b 90%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    p.sub {
+      color: rgba(255, 236, 244, 0.72);
+      font-size: 14px;
+      letter-spacing: 0.1em;
+      text-align: center;
+      margin-bottom: 34px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      width: min(680px, 100%);
+    }
+    .card {
+      text-decoration: none;
+      color: inherit;
+      padding: 28px 24px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 200, 225, 0.18);
+      backdrop-filter: blur(16px);
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #ff9ec7;
+      box-shadow: 0 18px 46px rgba(255, 110, 170, 0.22);
+    }
+    .emoji { font-size: 42px; }
+    .card h2 { font-size: 20px; color: #ffd89b; letter-spacing: 0.08em; }
+    .card p { font-size: 13.5px; line-height: 1.75; color: rgba(255, 240, 248, 0.78); }
+    .tag {
+      margin-top: 6px;
+      align-self: flex-start;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 158, 199, 0.18);
+      border: 1px solid rgba(255, 158, 199, 0.35);
+      color: #ffd6e8;
+    }
+  </style>
+</head>
+<body>
+  <h1>✨ 3D 浪漫粒子礼物 ✨</h1>
+  <p class="sub">支持手机触控旋转 · 摄像头 AI 手势控制 · 自定义情侣合照与音乐</p>
+  <div class="grid">
+    <a class="card" href="./couple-christmas-tree/">
+      <div class="emoji">🎄</div>
+      <h2>粉金 3D 情侣圣诞树</h2>
+      <p>万颗发光粒子汇聚旋转圣诞树，支持握拳聚合、张手散成星海、捏合放大情侣拍立得，内置 4 套主题与圣诞八音盒。</p>
+      <span class="tag">点击进入体验 →</span>
+    </a>
+    <a class="card" href="./valentine-rose-galaxy/">
+      <div class="emoji">🌹</div>
+      <h2>情人节 · 3D 玫瑰星河</h2>
+      <p>3D 绽放发光玫瑰 ↔ 双拍跳动水晶爱心 ↔ 漫天玫瑰星河三态丝滑变形，支持打字机电子情书与手势控制。</p>
+      <span class="tag">点击进入体验 →</span>
+    </a>
+  </div>
+</body>
+</html>
